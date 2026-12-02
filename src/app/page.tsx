@@ -48,10 +48,10 @@ export default function Home() {
                 </a>
               </div>
             </div>
-            <div className="mx-auto grid w-full max-w-sm grid-cols-3 items-end gap-3">
+            <div className="mx-auto grid w-full max-w-md grid-cols-3 items-end gap-3">
               {heroBooks.map((b, i) => (
                 <div key={b.id} className={i === 1 ? "group -translate-y-6" : "group"}>
-                  <BookCover book={b} />
+                  <BookCover book={b} compact />
                 </div>
               ))}
             </div>
